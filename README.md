@@ -69,7 +69,7 @@
 - [Achievements](#-achievements)
 - [Availability & Engagement Models](#-availability--engagement-models)
 - [FAQ](#-faq)
-- [My Setup](#-my-setup)
+- [My Setup](#%EF%B8%8F-my-setup)
 - [Fun Facts](#-fun-facts)
 - [Get In Touch](#-get-in-touch)
 
