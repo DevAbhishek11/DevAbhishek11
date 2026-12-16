@@ -38,7 +38,7 @@
   <a href="https://twitter.com/DevAbhishek11">
     <img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter" />
   </a>
-  <a href="https://devabhi.site">
+  <a href="https://www.devabhi.site">
     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/DevAbhishek11">
@@ -64,19 +64,14 @@
 - [Open Source & Contributions](#-open-source--contributions)
 - [Experience Timeline](#-experience-timeline)
 - [Education](#-education)
-- [Certifications & Currently Learning](#-certifications--currently-learning)
+- [Currently Learning](#-currently-learning)
 - [GitHub Stats](#-github-stats)
-- [Contribution Snake](#-contribution-snake)
-- [Coding Activity](#-coding-activity)
 - [Achievements](#-achievements)
-- [Testimonials](#-testimonials)
 - [Availability & Engagement Models](#-availability--engagement-models)
 - [FAQ](#-faq)
 - [My Setup](#-my-setup)
 - [Fun Facts](#-fun-facts)
-- [Support My Work](#-support-my-work)
 - [Get In Touch](#-get-in-touch)
-- [License](#-license)
 
 ---
 
@@ -109,9 +104,9 @@ I believe great software sits at the intersection of **three things**: it works 
 
 <div align="center">
 
-| 🧑‍💻 Experience | 🚀 Projects Shipped | ☁️ Apps in Production | 📈 Avg. Traffic Lift | 🌍 Client Base |
+| 🧑‍💻 Experience | 🚀 Projects Shipped | ☁️ Apps in Production | 📈 Best Traffic Lift | 🌍 Client Base |
 |:---:|:---:|:---:|:---:|:---:|
-| **2+ years** | **10+** | **6+** | **+40–90%** | **India · Global Remote** |
+| **2+ years** | **10+** | **6+** | **+40%** | **India · Global Remote** |
 
 </div>
 
@@ -316,18 +311,18 @@ flowchart LR
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white)
 
-### 📊 Animated Skill Proficiency
+### 📊 Skill Levels (my own estimate)
 
 | Skill | Level |
 |-------|-------|
-| React.js / Next.js | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#00F5FF"><animate attributeName="width" from="0" to="171" dur="1.4s" fill="freeze"/></rect></svg> **95%** |
-| Node.js / Express.js | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#39FF14"><animate attributeName="width" from="0" to="162" dur="1.4s" fill="freeze"/></rect></svg> **90%** |
-| React Native | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#61DAFB"><animate attributeName="width" from="0" to="158" dur="1.4s" fill="freeze"/></rect></svg> **88%** |
-| Laravel / PHP | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#FF2D20"><animate attributeName="width" from="0" to="153" dur="1.4s" fill="freeze"/></rect></svg> **85%** |
-| MySQL / MongoDB | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#47A248"><animate attributeName="width" from="0" to="153" dur="1.4s" fill="freeze"/></rect></svg> **85%** |
-| Tailwind / UI-UX | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#38B2AC"><animate attributeName="width" from="0" to="165" dur="1.4s" fill="freeze"/></rect></svg> **92%** |
-| AI / Chatbot Integration | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#ff00ff"><animate attributeName="width" from="0" to="144" dur="1.4s" fill="freeze"/></rect></svg> **80%** |
-| AWS / DevOps | <svg width="180" height="12"><rect width="180" height="12" rx="6" fill="#1e293b"/><rect width="0" height="12" rx="6" fill="#FF9900"><animate attributeName="width" from="0" to="135" dur="1.4s" fill="freeze"/></rect></svg> **75%** |
+| React.js / Next.js | **95%** |
+| Node.js / Express.js | **90%** |
+| React Native | **88%** |
+| Laravel / PHP | **85%** |
+| MySQL / MongoDB | **85%** |
+| Tailwind / UI-UX | **92%** |
+| AI / Chatbot Integration | **80%** |
+| AWS / DevOps | **75%** |
 
 ---
 
@@ -357,7 +352,7 @@ A MakeMyTrip-style travel booking platform integrating third-party flight/hotel 
 - **Frontend:** Next.js for fast, SEO-friendly search & booking flows
 - **Backend:** Laravel handling bookings, payments, and inventory sync
 - **Key challenge:** normalizing inconsistent third-party API responses into a unified booking model
-- 🔗 [Live Site](https://nextgentrip.com)
+- 🔗 [Live Site](https://nextgentrip.com) · [Case study](https://www.devabhi.site/projects/nextgentrip)
 
 </details>
 
@@ -374,7 +369,7 @@ A 6-panel management system covering event creation, registrations, payments, an
 - Role-based panels (super admin, organizer, staff, vendor, attendee, finance)
 - Real-time dashboard metrics for organizers
 - Payment tracking and reconciliation views
-- 🔗 [Live Site](https://ibri.in/jaihindmoment/)
+- 🔗 [Case study](https://www.devabhi.site/projects/event-management-portal)
 
 </details>
 
@@ -404,7 +399,6 @@ Cross-platform mobile quiz app with live leaderboards.
 
 - Timed quiz sessions with scoring logic
 - Leaderboard ranking synced via Laravel API
-- 🔗 [Live Site](https://robinq.online)
 
 </details>
 
@@ -416,8 +410,6 @@ Cross-platform mobile quiz app with live leaderboards.
 
 Modern e-commerce storefront with cart, checkout, and product catalog.
 
-- 🔗 [Live Site](https://bluestar.devabhi.site)
-
 </details>
 
 <details>
@@ -428,8 +420,6 @@ Modern e-commerce storefront with cart, checkout, and product catalog.
 
 Kitchen brand marketing site with product filters and fully responsive layout.
 
-- 🔗 [Live Site](https://inova.devabhi.site)
-
 </details>
 
 <details>
@@ -439,8 +429,6 @@ Kitchen brand marketing site with product filters and fully responsive layout.
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 SEO-optimized marketing site for a digital agency.
-
-- 🔗 [Live Site](https://code.devabhi.site)
 
 </details>
 
@@ -459,15 +447,18 @@ Cross-platform real-time chat app built for a private client.
 </details>
 
 <details>
-<summary><b>🎨 Personal Portfolio</b></summary>
+<summary><b>🎨 Personal Portfolio & Blog</b></summary>
 <br/>
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
-3D animated personal portfolio built with Next.js and Three.js.
+My own site: a Next.js front end with a Laravel API and admin panel for the blog, case studies and enquiries.
 
-- 🔗 [Live Site](https://devabhi.site)
+- Prices shown in the visitor's own currency
+- 99–100 on PageSpeed Insights for phones on the pages tested (Dec 2026)
+- 🔗 [Live Site](https://www.devabhi.site) · [Case studies](https://www.devabhi.site/projects)
 
 </details>
 
@@ -485,7 +476,8 @@ Mobile-repair booking site and SEO-focused Thai-market marketing sites, delivere
 
 ## 🌐 Open Source & Contributions
 
-- Actively maintaining and contributing to my own public repos — check the [pinned repos](https://github.com/DevAbhishek11) on my profile for the latest.
+- **[mini-arcade](https://github.com/DevAbhishek11/mini-arcade)** — fifteen real-time multiplayer games in one TypeScript monorepo, with the server deciding every move.
+- **[ApNextJsPortfolio](https://github.com/DevAbhishek11/ApNextJsPortfolio)** — a portfolio, blog and private admin CMS on Next.js.
 - Open to collaborating on open-source projects in the **React / Next.js / Laravel / React Native** ecosystem.
 - Happy to review PRs or pair on issues — feel free to tag me.
 
@@ -531,16 +523,7 @@ timeline
 
 ---
 
-## 📜 Certifications & Currently Learning
-
-> _Add your real certification badges/links here as you earn them — e.g. AWS Certified Developer, Meta Front-End Professional, etc. Placeholder structure below is ready to fill in:_
-
-| Certification | Issuer | Status |
-|---|---|---|
-| _e.g. AWS Certified Cloud Practitioner_ | _Amazon Web Services_ | _Add link when earned_ |
-| _e.g. Meta Front-End Developer_ | _Meta / Coursera_ | _Add link when earned_ |
-
-**🌱 Currently learning / leveling up in:**
+## 🌱 Currently Learning
 
 <p>
   <img src="https://img.shields.io/badge/AI%20Agents-black?style=for-the-badge&logo=openai&logoColor=00F5FF" />
@@ -564,40 +547,9 @@ timeline
 
   <br/>
 
-  <img src="https://github-profile-trophy.vercel.app/?username=DevAbhishek11&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
 
-  <br/>
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=DevAbhishek11&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=00F5FF&line=ff00ff&point=39FF14" alt="GitHub Activity Graph" width="100%" />
 
 </div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/DevAbhishek11/DevAbhishek11/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake animation" width="100%" />
-  <sub>Generated via the <a href="https://github.com/Platane/snk">Platane/snk</a> GitHub Action — animates your real contribution graph.</sub>
-</div>
-
----
-
-## ⌨️ Coding Activity
-
-<div align="center">
-
-<!--START_SECTION:waka-->
-```text
-Weekly development breakdown will appear here once WakaTime is connected.
-Connect via: https://wakatime.com/  →  add WAKATIME_API_KEY to repo secrets
-→  set up https://github.com/athul/waka-readme in a workflow.
-```
-<!--END_SECTION:waka-->
-
-</div>
-
-<sub>💡 Set up the <a href="https://github.com/athul/waka-readme">waka-readme</a> Action to auto-populate this block with your real weekly language/editor breakdown.</sub>
 
 ---
 
@@ -608,18 +560,6 @@ Connect via: https://wakatime.com/  →  add WAKATIME_API_KEY to repo secrets
 - ☁️ Managed cloud infrastructure on **AWS EC2** and **S3**.
 - 🧠 Integrated AI-driven features and chatbots into real-world apps.
 - 🌏 Fluent in **English** and **Hindi**; comfortable with global clients.
-
----
-
-## 💬 Testimonials
-
-> "Abhishek consistently delivers clean, production-ready code and communicates clearly throughout the project."
-> — *Client feedback*
-
-> "Great problem solver, easy to work with, and fast turnaround on features."
-> — *Team feedback*
-
-<sub>Have worked with me? Feel free to open an issue with your feedback and I'll feature it here.</sub>
 
 ---
 
@@ -668,8 +608,6 @@ Yes, I offer maintenance/support retainers after launch — bug fixes, monitorin
 | Category | What I use |
 |---|---|
 | **Editor** | VS Code |
-| **OS** | _Add your OS here_ |
-| **Terminal** | _Add your terminal/shell here_ |
 | **API Testing** | Postman |
 | **Design** | Figma |
 | **Project Management** | Jira, Trello |
@@ -701,11 +639,11 @@ Yes, I offer maintenance/support retainers after launch — bug fixes, monitorin
 
 <p>
   <img src="https://img.shields.io/badge/Phone-%2B91%20705--629--8363-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
-  <img src="https://img.shields.io/badge/Location-Amar%20Vihar%2C%20Shahabad%20Markanda%2C%20India-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <img src="https://img.shields.io/badge/Location-India%20(Remote)-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white" />
 </p>
 
 <p>
-  <a href="https://devabhi.site"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
+  <a href="https://www.devabhi.site"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" /></a>
   <a href="https://github.com/DevAbhishek11"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/ap-abhishek/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://twitter.com/DevAbhishek11"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
